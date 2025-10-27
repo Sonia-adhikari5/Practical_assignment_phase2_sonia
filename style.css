@@ -1,0 +1,259 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #121212;
+  color: #d6cbbf;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 6rem;
+}
+
+header {
+  background-color: #1a1a1a;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  color: #d6cbbf;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #d6cbbf;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #c7a56b;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background-color: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-text {
+  text-align: center;      /* centers all text and buttons */
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* centers them horizontally */
+  justify-content: center; /* keeps everything in the middle nicely */
+}
+
+
+.subtitle {
+  color: #c7a56b;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  background-color: #4e3c2c;
+  color: #e8dccb;
+  padding: 0.7rem 1.5rem;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #6b4f36;
+}
+
+/* Candles beside name */
+.name-candle {
+  width: 60px;               /* size of candles (make bigger or smaller as you like) */
+  vertical-align: middle;    /* keeps them aligned with your name */
+}
+
+.left-candle {
+  margin-right: 10px;        /* space between left candle and name */
+}
+
+.right-candle {
+  margin-left: 10px;         /* space between right candle and name */
+}
+
+
+/* About Section */
+/* WHO I AM SECTION */
+#about {
+  background-color: #1b1a18; /* dark brownish black */
+  color: #d8d4ca;
+  padding: 100px 120px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.about-container {
+  display: flex;
+  gap: 80px;
+  max-width: 1200px;
+}
+
+/* LEFT SIDE */
+.about-left {
+  flex: 1;
+  text-align: center;
+}
+
+.photo-frame {
+  background-color: #c7a56b; /* gold border frame */
+  padding: 10px;
+  display: inline-block;
+}
+
+.photo-frame img {
+  width: 230px;
+  height: auto;
+  display: block;
+}
+
+.personal-info {
+  text-align: left;
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #d8d4ca;
+  line-height: 1.6;
+}
+
+/* RIGHT SIDE */
+.about-right {
+  flex: 2;
+}
+
+.about-right h2 {
+  font-size: 2rem;
+  color: #e5e0d8;
+  margin-bottom: 15px;
+}
+
+.about-right p {
+  color: #d8d4ca;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.traits {
+  color: #c7a56b;
+  font-weight: 600;
+  margin: 25px 0;
+}
+
+.skills-text h4 {
+  color: #c7a56b;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+.skills-text p {
+  font-size: 0.95rem;
+  color: #cad8d3;
+  line-height: 1.6;
+}
+.skills-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.skills-intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #4093a3;
+  margin-bottom: 10px;
+}
+
+.skills-intro p {
+  font-family: 'Poppins', sans-serif;
+  color: #555;
+  font-size: 1rem;
+}
+
+
+/* Skills Section */
+.skills {
+  background-color: #1a1a1a;
+  padding: 5rem 10%;
+  text-align: center;
+}
+
+.section-subtitle {
+  margin-bottom: 2rem;
+  color: #c7a56b;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.skills-container img {
+  width: 70px;
+  transition: transform 0.3s;
+}
+
+.skills-container img:hover {
+  transform: scale(1.1);
+}
+
+/* Contact Section */
+.contact {
+  padding: 5rem 10%;
+  background-color: #141414;
+  text-align: center;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+.contact-links a {
+  color: #c7a56b;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-links a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #a89b86;
+}
