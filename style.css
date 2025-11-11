@@ -235,6 +235,77 @@ nav a:hover {
   text-align: center;
 }
 
+/* Contact Section Styles */
+.contact-section {
+  background-color: #f1f3f6; /* light gray background */
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #111827; /* dark gray/black */
+}
+
+.contact-subtitle {
+  font-size: 1rem;
+  margin-bottom: 40px;
+  color: #6b7280; /* gray text */
+}
+
+.contact-form {
+  background-color: #ffffff; /* white form */
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border: 1px solid #d1d5db; /* light gray border */
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #111827; /* dark gray on focus */
+}
+
+.contact-form button {
+  padding: 12px 20px;
+  background-color: #111827; /* dark button */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #374151; /* slightly lighter on hover */
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .contact-form {
+    padding: 30px 20px;
+  }
+}
+
+
 .contact-links {
   display: flex;
   flex-direction: column;
